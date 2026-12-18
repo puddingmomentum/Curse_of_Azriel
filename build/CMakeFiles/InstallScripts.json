@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rob/source/Curse_of_Azriel/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
